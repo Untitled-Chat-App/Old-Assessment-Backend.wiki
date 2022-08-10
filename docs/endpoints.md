@@ -36,7 +36,7 @@ The status code of that error will be 422 and it will look like this:
 
 **Schema:**
 
-<img src="./images/validation_error.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/validation_error.jpg" alt="drawing" width="690" height="auto"/>
 
 **What it will look like:**
 

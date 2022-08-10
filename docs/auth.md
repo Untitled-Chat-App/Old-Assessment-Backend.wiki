@@ -29,7 +29,7 @@ Each user has a default set of permissions which is things they can do with the 
 
 Image of schema:
 
-<img src="./images/token_request_schema.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/token_request_schema.jpg" alt="drawing" width="690" height="auto"/>
 
 **Example Request:**
 ```bash

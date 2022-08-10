@@ -12,7 +12,7 @@ This endpoint is used to create new chatrooms. You submit the room name and an o
 
 **Request Schema:**
 
-<img src="./images/new_chatroom_schema.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/new_chatroom_schema.jpg" alt="drawing" width="690" height="auto"/>
 
 Rooms names can contain spaces but are limited to 32 characters.  
 Room descriptions are optional and don't have a limit as of now
@@ -73,7 +73,7 @@ No two rooms have the same id so you will get the room, if you don't get it that
 
 **Request Schema:**
 
-<img src="./images/get_room_by_id_schema.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/get_room_by_id_schema.jpg" alt="drawing" width="690" height="auto"/>
 
 **Request**  
 ```bash
