@@ -50,7 +50,7 @@ This endpoint is used to signup users/create new users for the app.
 
 **Request Schema:**
 
-<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/signup_request_schema.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://raw.githubusercontent.com/Untitled-Chat-App/Backend/main/docs/images/signup_request_schema.jpg" alt="drawing" width="690" height="auto"/>
 
 **Request**  
 A request to this endpoint will look like this:
@@ -165,7 +165,7 @@ This endpoint if for getting a user object by the id. It searches the database f
 
 **Request Schema:**
 
-<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/get_user_by_id.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://raw.githubusercontent.com/Untitled-Chat-App/Backend/main/docs/images/get_user_by_id.jpg" alt="drawing" width="690" height="auto"/>
 
 user_id must be passed in the path and must be an integer.
 
@@ -220,7 +220,7 @@ This endpoint is used to update a specific user. For example changing their pass
 
 **Request Schema:**
 
-<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/update_users_schema.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://raw.githubusercontent.com/Untitled-Chat-App/Backend/main/docs/images/update_users_schema.jpg" alt="drawing" width="690" height="auto"/>
 
 The user id just like the get user by id endpoint needs to be passed in the path.
 
@@ -325,7 +325,7 @@ This endpoint is basically the same as the `PATCH /api/users/{user_id}` endpoint
 
 **Request Schema:**
 
-<img src="https://github.com/Untitled-Chat-App/Backend/tree/main/docs/images/update_me_schema.jpg" alt="drawing" width="690" height="auto"/>
+<img src="https://raw.githubusercontent.com/Untitled-Chat-App/Backend/main/docs/images/update_me_schema.jpg" alt="drawing" width="690" height="auto"/>
 
 The `attribute` is the name of the value you want to change.  
 **Options:**  `"username", "password", "email", "public_key"`  
