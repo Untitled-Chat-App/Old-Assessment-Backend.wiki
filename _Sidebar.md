@@ -1,12 +1,10 @@
 # API Documentation/Reference
 
----
-
 ## Contents
 
 ### Info and objects:
 
-* [Introduction](#introduction)
+* [Introduction](introduction#introduction)
   * [Base URL](#base-url)
   * [Format for endpoints](#format-for-endpoints)
 * [Authentication & Authorization](#authentication--authorization)
